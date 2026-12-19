@@ -1,0 +1,16 @@
+[
+  {
+    "domain": "hardened.example",
+    "spf": ["v=spf1 include:_spf.google.com -all"],
+    "dmarc": ["v=DMARC1; p=reject; sp=reject; pct=100; rua=mailto:dmarc@hardened.example"],
+    "dkim": {
+      "s1": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "domain": "legacy.example",
+    "spf": ["v=spf1 +all"],
+    "dmarc": ["v=DMARC1; p=none"],
+    "dkim": {}
+  }
+]
